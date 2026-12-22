@@ -1,0 +1,12 @@
+arm,family,params,nll_bits_per_cell,mmd_w4,c2st,source
+moiqp_mmd,quantum circuit,256,9.484,0.91,0.533,2026-12-09 evening run
+ar,classical,2456,9.500,0.95,0.521,2026-12-09 evening run
+mob,classical,136,9.517,1.43,0.535,2026-12-09 evening run
+moiqp_nll,quantum circuit,256,9.522,1.06,0.547,2026-12-09 evening run
+mob_match,classical,255,9.540,0.70,0.540,2026-12-09 evening run
+ar_match,classical,278,9.731,4.69,0.632,2026-12-09 evening run
+mps,classical (compiles to a circuit),279,9.787,2.30,0.624,2026-12-09 evening run
+iqp_nll,quantum circuit,272,10.407,11.36,0.736,2026-12-09 evening run
+iqp_mmd,quantum circuit,272,10.585,,0.76,2026-12-09 overnight run (range 10.58-10.59)
+qcbm,quantum circuit,128,12.50,,0.88,2026-12-09 overnight run (range 12.43-12.57)
+bern,classical,16,15.04,,0.91,2026-12-09 overnight run

@@ -1,0 +1,8 @@
+arm,family,params,gap_latent_2000,sd_2000,gap_latent_2638,sd_2638
+gauss,classical,0,0.057,0.004,0.140,0.013
+mlp_small,classical,216,0.138,0.016,0.217,0.035
+mlp_match,classical,450,0.058,0.011,0.154,0.022
+fourier,classical,450,0.088,0.016,0.164,0.024
+quantum,quantum circuit,440,0.143,0.014,0.216,0.030
+quantum_noent,quantum circuit (no entanglement),440,0.118,0.032,0.206,0.029
+mlp,classical,19848,0.006,0.019,0.047,0.028

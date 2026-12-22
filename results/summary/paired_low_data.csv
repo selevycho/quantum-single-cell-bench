@@ -1,0 +1,9 @@
+run,setting,cells,mean_diff,sd,target_wins,splits,note
+r3,NLL-trained classical baselines,300,-0.288,0.178,5,5,best of ar_match ar mob mob_match moising
+r3,NLL-trained classical baselines,600,-0.080,0.062,5,5,best of ar_match ar mob mob_match moising
+r3,NLL-trained classical baselines,1000,-0.072,0.073,4,5,best of ar_match ar mob mob_match moising
+r3,NLL-trained classical baselines,2638,0.005,0.015,1,5,best of ar_match ar mob mob_match moising
+r4,+ classical mixtures trained with the same MMD loss,300,0.038,0.040,1,5,adds mob_mmd moising_mmd
+r4,+ classical mixtures trained with the same MMD loss,600,-0.018,0.060,2,5,adds mob_mmd moising_mmd
+r4,+ same MMD loss + early stopping for every arm,300,0.129,0.119,1,5,--early-stop
+r4,+ same MMD loss + early stopping for every arm,600,0.012,0.079,2,5,--early-stop

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qscbench"
+version = "0.1.0"
+description = "A small, honest benchmark of quantum generative models for single-cell RNA-seq on exact simulators"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "torch>=2.1",
+    "scikit-learn>=1.3",
+    "pandas>=2.0",
+    "anndata>=0.9",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+pennylane = ["pennylane>=0.35"]
+
+[project.scripts]
+qscbench = "qscbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qscbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::FutureWarning", "ignore::UserWarning", "ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 150
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E741"]
